@@ -73,3 +73,8 @@ python report.py                     # results.md + figures/
 ## Ideas for next steps
 Add numerical weather forecasts as known-future inputs; probabilistic (quantile) forecasts; longer horizons;
 more sites/seasons; a Power-to-X extension (forecast-driven electrolyser scheduling).
+
+## Figures
+![Model comparison](figures/model_comparison.png)
+![Forecast vs actual](figures/forecast_vs_actual.png)
+![Error by horizon](figures/error_by_horizon.png)
