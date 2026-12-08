@@ -78,3 +78,9 @@ more sites/seasons; a Power-to-X extension (forecast-driven electrolyser schedul
 ![Model comparison](figures/model_comparison.png)
 ![Forecast vs actual](figures/forecast_vs_actual.png)
 ![Error by horizon](figures/error_by_horizon.png)
+
+
+## Interactive Dashboard
+Explore the published [Tableau Public dashboard](https://public.tableau.com/app/profile/sumit.sasmal/viz/SolarPowerForecastingModelComparisonandLSTMAblation/Dashboard1) for the six-model nRMSE comparison, RMSE reduction versus the seasonal-naive baseline, and LSTM ablation across input-window lengths and weather-feature sets.
+
+**Highlights:** XGBoost achieved the lowest nRMSE (13.96%), with a 20.8% RMSE reduction versus seasonal naive. In the tested LSTM ablations, power-only inputs slightly outperformed adding weather features.
